@@ -1,0 +1,11 @@
+{
+  "locale": "en-US",
+  "translations": {
+    "1849474774761502421": "My translation inside the template",
+    "5632942845761920336": "My translation inside the attributes of the template",
+    "4336413312894260363": "My translation inside TS",
+    "3290432923398863745": "My translation inside the template non-standalone",
+    "8134390140615821213": "My translation inside the attributes of the template non-standalone",
+    "176320234694008148": "My translation inside TS non-standalone"
+  }
+}
